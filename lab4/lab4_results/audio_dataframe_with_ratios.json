@@ -1,0 +1,28 @@
+{
+  "total_files": 33,
+  "columns": [
+    "absolute_audio_path",
+    "relative_audio_path",
+    "audio_category",
+    "amplitude_ratio",
+    "amplitude_ratio_range"
+  ],
+  "amplitude_ratio_stats": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "std": 0.0
+  },
+  "range_distribution": {
+    "0.0-0.1": 33,
+    "0.1-0.2": 0,
+    "0.2-0.3": 0,
+    "0.3-0.4": 0,
+    "0.4-0.5": 0,
+    "0.5-0.6": 0,
+    "0.6-0.7": 0,
+    "0.7-0.8": 0,
+    "0.8-0.9": 0,
+    "0.9-1.0": 0
+  }
+}
